@@ -16,3 +16,9 @@ Reproduce the main callback rate difference between resumes assigned White-sound
 ## Data
 
 Place `labor_market_discrimination.csv` in `data/raw/`.
+
+## Replication Plan
+
+See [Stage 0: Replication Plan](docs/00_replication_plan.md)
+for the replication targets, estimands, model
+specifications, and success criteria.
