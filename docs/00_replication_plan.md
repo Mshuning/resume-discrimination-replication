@@ -92,8 +92,7 @@ $$
 ### C. Secondary Analysis: Résumé-Quality Heterogeneity
 
 $$
-call_i = \alpha + \beta_1 white_i + \beta_2 high\_quality_i
-+ \beta_3(white_i \times high\_quality_i) + \varepsilon_i.
+call_i = \alpha + \beta_1 white_i + \beta_2 high\_quality_i + \beta_3(white_i \times high\_quality_i) + \varepsilon_i.
 $$
 
 - The interaction coefficient $\beta_3$ measures the **difference in quality-associated callback gaps across the two assigned name groups**.
