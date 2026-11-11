@@ -3,7 +3,7 @@
 **Paper:** Bertrand, M., & Mullainathan, S. (2004). *Are Emily and Greg More Employable Than Lakisha and Jamal? A Field Experiment on Labor Market Discrimination.* *American Economic Review, 94*(4), 991–1013. [DOI: 10.1257/0002828042002561](https://doi.org/10.1257/0002828042002561)  
 **Project:** Resume Discrimination Replication  
 **Version:** v1.0 (Stage 0 plan; original paper's Table 1 and Table 4 notes reviewed)  
-**Prepared:** 2026-10-23  
+**Prepared:** 2026-11-11  
 **Status:** Stage 0 — replication targets specified before data analysis
 
 
@@ -19,8 +19,8 @@ The treatment of interest is the **perceived racial signal conveyed by an assign
 - **Setting:** Job advertisements in Boston and Chicago, United States.
 - **Unit of analysis:** A résumé submitted in response to a particular job advertisement (résumé–job-ad observation).
 - **Expected full sample:** 4,870 résumés, according to the project codebook; to be verified against the CSV in Stage 1.
-- **Treatment assignment:** Résumés were randomly assigned names associated with different perceived racial identities; résumé quality was also manipulated as part of the experimental design.
-- **Outcome:** Whether the employer contacted the applicant, not whether the applicant ultimately received a job offer.
+- **Treatment assignment:** Résumés were classified into higher- and lower-quality groups based on credentials and employment histories, with additional qualifications introduced to strengthen the quality distinction. For each job advertisement, typically two résumés from each quality group were selected, and racial-sounding names were randomly assigned within each quality group.
+- **Outcome:** Whether the fictitious applicant received a callback or email response for an interview, rather than an actual job offer.
 - **Clustering structure:** Multiple résumés were submitted to the same job advertisement, identified by `ad_id`. Statistical inference should account for possible within-ad dependence.
 
 ## 3. Replication Targets
@@ -32,21 +32,24 @@ The treatment of interest is the **perceived racial signal conveyed by an assign
 | Published benchmark | White-sounding names | African-American-sounding names |
 |---|---:|---:|
 | Number of résumés | 2,435 | 2,435 |
+| Inferred callback count | 235 | 157 |
 | Callback rate | 9.65% | 6.45% |
 
 - **Target absolute difference:** Approximately **3.20 percentage points**, calculated as White minus African-American.
 - **Target ratio:** Approximately **1.50** (9.65 / 6.45).
 - **Reproduction objectives:** Verify group sizes and callback counts; calculate callback rates, absolute and relative differences, the rate ratio, and measures of statistical uncertainty.
-- **Original statistical test:** The final column of Table 1 reports a **test of equality of proportions**. The full-sample p-value is displayed as `0.0000` after rounding; this **does not mean that the true p-value is zero**.
+- **Original statistical test:** The final column of Table 1 reports a **test of equality of proportions**. The full-sample p-value is displayed as `0.0000` after rounding.
 
 ### Secondary Target — Heterogeneity by Résumé Quality
 
 **Published result to reproduce:** Table 4, Panel A, p. 1001 (*Subjective Measure of Quality*), comparing callback rates by assigned name signal and résumé quality.
 
-| Assigned name signal | Low-quality résumés | High-quality résumés |
-|---|---:|---:|
-| White-sounding | 8.50% (n = 1,212) | 10.79% (n = 1,223) |
-| African-American-sounding | 6.19% (n = 1,212) | 6.70% (n = 1,223) |
+| Assigned name signal | Résumé quality | N | Callback rate | Inferred callback count |
+|---|---|---:|---:|---:|
+| White-sounding | Low | 1,212 | 8.50% | 103 |
+| White-sounding | High | 1,223 | 10.79% | 132 |
+| African-American-sounding | Low | 1,212 | 6.19% | 75 |
+| African-American-sounding | High | 1,223 | 6.70% | 82 |
 
 - Compare callback rates for high- versus low-quality résumés within each name group.
 - Examine whether the callback-rate difference associated with résumé quality varies by assigned racial signal.
@@ -57,7 +60,7 @@ The treatment of interest is the **perceived racial signal conveyed by an assign
 
 | Role | Variable | Definition |
 |---|---|---|
-| Outcome | `call` | 1 if the employer called back; 0 otherwise |
+| Outcome | `call` | 1 if an interview callback or email response was recorded; 0 otherwise |
 | Treatment | `white` (derived) | 1 if `race == "w"`; 0 if `race == "b"` |
 | Résumé quality | `high_quality` (derived) | Equal to `h`; 1 for high quality, 0 for low quality |
 | Clustering identifier | `ad_id` | Identifier for the job advertisement |
