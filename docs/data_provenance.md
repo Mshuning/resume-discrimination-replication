@@ -32,7 +32,7 @@ https://doi.org/10.3886/E116023V1
 - Documentation: https://openintro.org/data/index.php?data=lakisha
 - The OpenIntro CSV is byte-for-byte identical to the instructor-provided CSV, as verified using SHA-256.
 
-## 5. Data Source Verification
+## 4. Data Source Verification
 
 - Immediate source: Course instructor.
 - Matching public dataset: OpenIntro, lakisha.csv.
@@ -42,7 +42,7 @@ https://doi.org/10.3886/E116023V1
 - Conclusion: The instructor-provided CSV and OpenIntro's lakisha.csv are byte-for-byte identical.
 
 
-## 6. Cross-Format Data Verification
+## 5. Cross-Format Data Verification
 
 ### Reference Dataset
 
@@ -90,3 +90,21 @@ No discrepancies were detected in the 63 shared variables.
 - Data types were not required to match.
 - Numerical values were compared using the specified tolerance.
 - The exact transmission path of the teaching dataset has not been established.
+
+## 6. Additional DTA-only Variables
+
+The original DTA file contains two additional variables: `id` and `ad`.
+
+The available variable labels identify these variables only as `ID` and `Ad #`.
+Their substantive definitions and intended use could not be established.
+
+Exploratory checks found that:
+
+- `id` contains mixed categorical and numeric-like values.
+- `ad` is not a unique identifier.
+- The combination of `id` and `ad` does not uniquely identify employment advertisements.
+- Each `adid` is associated with exactly one observed `(id, ad)` combination.
+- However, some `(id, ad)` combinations are associated with multiple `adid` values.
+
+Both variables were excluded from the teaching dataset and subsequent analysis.
+The original DTA file remains unchanged.
