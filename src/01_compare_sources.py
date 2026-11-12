@@ -156,3 +156,52 @@ assert_frame_equal(
 
 print(f"\nPASS: All {len(csv_check.columns)} shared variables match!")
 print(f"All {len(csv_check)} observations match.")
+
+# %% 10. Inspect DTA-only variables
+for col in ["id", "ad", "adid"]:
+    print(f"\n{'='*40}")
+    print(f"Variable: {col}")
+
+    print("Data type:", dta_data[col].dtype)
+
+    print("Unique values:", dta_data[col].nunique())
+
+    print("\nValue counts:")
+    print(dta_data[col].value_counts(dropna=False).head(20))
+
+for col in ["id", "ad", "adid"]:
+    print(col, "->", labels.get(col))
+
+
+# %% 11. Investigate relationships among id, ad, and adid
+
+# 1. Check whether id is associated with city
+id_city = pd.crosstab(dta_data["id"], dta_data["city"])
+id_city["total"] = id_city.sum(axis=1)
+
+print("ID and city relationship:")
+print(id_city.sort_values("total", ascending=False).head(15))
+
+# 2. Check how many adid values correspond to each ad
+print("\nUnique adid values per ad:")
+print(dta_data.groupby("ad")["adid"].nunique().value_counts().sort_index())
+
+# 3. Check how many adid values correspond to each id
+print("\nUnique adid values per id:")
+print(dta_data.groupby("id")["adid"].nunique().value_counts().sort_index())
+
+# 4. Check whether id + ad identifies adid
+pair_table = dta_data[["id", "ad", "adid"]].drop_duplicates()
+
+pair_to_adid = (pair_table.groupby(["id", "ad"])["adid"].nunique())
+
+adid_to_pair = (pair_table.groupby("adid").size())
+
+print("\nNumber of adid values per (id, ad) pair:")
+print(pair_to_adid.value_counts().sort_index())
+
+print("\nNumber of (id, ad) pairs per adid:")
+print(adid_to_pair.value_counts().sort_index())
+
+print("\nUnique (id, ad) pairs:", len(pair_to_adid))
+print("Unique adid values:", dta_data["adid"].nunique())
