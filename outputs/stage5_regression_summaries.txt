@@ -1,0 +1,103 @@
+
+============================================================
+M1_Baseline
+============================================================
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                   call   R-squared:                       0.003
+Model:                            OLS   Adj. R-squared:                  0.003
+Method:                 Least Squares   F-statistic:                     16.93
+Date:                Fri, 18 Dec 2026   Prob (F-statistic):           3.94e-05
+Time:                        16:03:35   Log-Likelihood:                -562.24
+No. Observations:                4870   AIC:                             1128.
+Df Residuals:                    4868   BIC:                             1141.
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept      0.0645      0.006     11.713      0.000       0.054       0.075
+white          0.0320      0.008      4.115      0.000       0.017       0.047
+==============================================================================
+Omnibus:                     2969.205   Durbin-Watson:                   1.440
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            18927.068
+Skew:                           3.068   Prob(JB):                         0.00
+Kurtosis:                      10.458   Cond. No.                         2.62
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+
+============================================================
+M2_Design
+============================================================
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                   call   R-squared:                       0.008
+Model:                            OLS   Adj. R-squared:                  0.007
+Method:                 Least Squares   F-statistic:                     9.808
+Date:                Fri, 18 Dec 2026   Prob (F-statistic):           6.70e-08
+Time:                        16:03:35   Log-Likelihood:                -551.14
+No. Observations:                4870   AIC:                             1112.
+Df Residuals:                    4865   BIC:                             1145.
+Df Model:                           4                                         
+Covariance Type:            nonrobust                                         
+================================================================================
+                   coef    std err          t      P>|t|      [0.025      0.975]
+--------------------------------------------------------------------------------
+Intercept        0.0810      0.009      9.322      0.000       0.064       0.098
+C(city)[T.c]    -0.0345      0.008     -4.239      0.000      -0.050      -0.019
+C(sex)[T.m]     -0.0204      0.010     -2.125      0.034      -0.039      -0.002
+white            0.0323      0.008      4.150      0.000       0.017       0.047
+h                0.0143      0.008      1.836      0.066      -0.001       0.029
+==============================================================================
+Omnibus:                     2951.492   Durbin-Watson:                   1.447
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            18644.481
+Skew:                           3.048   Prob(JB):                         0.00
+Kurtosis:                      10.397   Cond. No.                         4.44
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+
+============================================================
+M3_Full
+============================================================
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                   call   R-squared:                       0.024
+Model:                            OLS   Adj. R-squared:                  0.022
+Method:                 Least Squares   F-statistic:                     10.75
+Date:                Fri, 18 Dec 2026   Prob (F-statistic):           7.54e-20
+Time:                        16:03:35   Log-Likelihood:                -512.15
+No. Observations:                4870   AIC:                             1048.
+Df Residuals:                    4858   BIC:                             1126.
+Df Model:                          11                                         
+Covariance Type:            nonrobust                                         
+=====================================================================================
+                        coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------------
+Intercept             0.0286      0.043      0.660      0.509      -0.056       0.114
+C(city)[T.c]         -0.0285      0.008     -3.396      0.001      -0.045      -0.012
+C(sex)[T.m]          -0.0158      0.010     -1.570      0.116      -0.035       0.004
+C(education)[T.1]     0.0078      0.058      0.134      0.893      -0.107       0.122
+C(education)[T.2]     0.0358      0.044      0.822      0.411      -0.050       0.121
+C(education)[T.3]     0.0105      0.041      0.255      0.799      -0.070       0.091
+C(education)[T.4]     0.0218      0.041      0.537      0.591      -0.058       0.101
+white                 0.0315      0.008      4.077      0.000       0.016       0.047
+h                     0.0114      0.008      1.423      0.155      -0.004       0.027
+years_exp             0.0027      0.001      3.382      0.001       0.001       0.004
+computer_skills      -0.0160      0.011     -1.463      0.144      -0.037       0.005
+special_skills        0.0673      0.008      7.922      0.000       0.051       0.084
+==============================================================================
+Omnibus:                     2887.014   Durbin-Watson:                   1.471
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            17643.599
+Skew:                           2.976   Prob(JB):                         0.00
+Kurtosis:                      10.178   Cond. No.                         228.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+

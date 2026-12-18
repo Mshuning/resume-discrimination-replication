@@ -1,0 +1,772 @@
+
+============================================================
+RUN: 01_compare_sources.py
+============================================================
+Project root: D:\11243\OneDrive\文档\STUDY\Postgraduate\RBUS510 Research Methods in Business, AY2026_27\Replication Folder-20261022\resume-discrimination-replication
+CSV exists: True
+DTA exists: True
+CSV dimensions: (4870, 63)
+DTA dimensions: (4870, 65)
+
+CSV columns:
+['education', 'n_jobs', 'years_exp', 'honors', 'volunteer', 'military', 'emp_holes', 'occup_specific', 'occup_broad', 'work_in_school', 'email', 'computer_skills', 'special_skills', 'first_name', 'sex', 'race', 'h', 'l', 'call', 'city', 'kind', 'ad_id', 'frac_black', 'frac_white', 'l_med_hh_inc', 'frac_dropout', 'frac_colp', 'l_inc', 'col', 'exp_min_req', 'school_req', 'eoe', 'parent_sales', 'parent_emp', 'branch_sales', 'branch_emp', 'fed', 'frac_black_emp_zip', 'frac_white_emp_zip', 'l_med_hh_inc_emp_zip', 'frac_dropout_emp_zip', 'frac_colp_emp_zip', 'l_inc_emp_zip', 'manager', 'supervisor', 'secretary', 'off_support', 'sales_rep', 'retail_sales', 'req', 'exp_req', 'com_req', 'educ_req', 'comp_req', 'org_req', 'manuf', 'trans_com', 'bank_real', 'trade', 'bus_service', 'oth_service', 'miss_ind', 'ownership']
+
+DTA columns:
+['id', 'ad', 'education', 'ofjobs', 'yearsexp', 'honors', 'volunteer', 'military', 'empholes', 'occupspecific', 'occupbroad', 'workinschool', 'email', 'computerskills', 'specialskills', 'firstname', 'sex', 'race', 'h', 'l', 'call', 'city', 'kind', 'adid', 'fracblack', 'fracwhite', 'lmedhhinc', 'fracdropout', 'fraccolp', 'linc', 'col', 'expminreq', 'schoolreq', 'eoe', 'parent_sales', 'parent_emp', 'branch_sales', 'branch_emp', 'fed', 'fracblack_empzip', 'fracwhite_empzip', 'lmedhhinc_empzip', 'fracdropout_empzip', 'fraccolp_empzip', 'linc_empzip', 'manager', 'supervisor', 'secretary', 'offsupport', 'salesrep', 'retailsales', 'req', 'expreq', 'comreq', 'educreq', 'compreq', 'orgreq', 'manuf', 'transcom', 'bankreal', 'trade', 'busservice', 'othservice', 'missind', 'ownership']
+Columns only in CSV:
+['ad_id', 'bank_real', 'bus_service', 'com_req', 'comp_req', 'computer_skills', 'educ_req', 'emp_holes', 'exp_min_req', 'exp_req', 'first_name', 'frac_black', 'frac_black_emp_zip', 'frac_colp', 'frac_colp_emp_zip', 'frac_dropout', 'frac_dropout_emp_zip', 'frac_white', 'frac_white_emp_zip', 'l_inc', 'l_inc_emp_zip', 'l_med_hh_inc', 'l_med_hh_inc_emp_zip', 'miss_ind', 'n_jobs', 'occup_broad', 'occup_specific', 'off_support', 'org_req', 'oth_service', 'retail_sales', 'sales_rep', 'school_req', 'special_skills', 'trans_com', 'work_in_school', 'years_exp']
+
+Columns only in DTA:
+['ad', 'adid', 'bankreal', 'busservice', 'compreq', 'computerskills', 'comreq', 'educreq', 'empholes', 'expminreq', 'expreq', 'firstname', 'fracblack', 'fracblack_empzip', 'fraccolp', 'fraccolp_empzip', 'fracdropout', 'fracdropout_empzip', 'fracwhite', 'fracwhite_empzip', 'id', 'linc', 'linc_empzip', 'lmedhhinc', 'lmedhhinc_empzip', 'missind', 'occupbroad', 'occupspecific', 'offsupport', 'ofjobs', 'orgreq', 'othservice', 'retailsales', 'salesrep', 'schoolreq', 'specialskills', 'transcom', 'workinschool', 'yearsexp']
+
+Same number of observations: True
+Same number of variables: False
+id: ID
+ad: Ad #
+ofjobs: number of jobs listed on resume
+adid: employment ad identifier
+
+Selected DTA variables:
+  id ad  ofjobs   adid
+0  b  1       2  384.0
+1  b  1       3  384.0
+2  b  1       1  384.0
+3  b  1       4  384.0
+4  b  1       3  385.0
+5  b  1       2  386.0
+6  b  1       2  386.0
+7  b  1       4  385.0
+8  b  1       3  386.0
+9  b  1       2  386.0
+
+Unique values:
+id         289
+ad         303
+ofjobs       7
+adid      1323
+dtype: int64
+Number of mapped variables: 63
+
+Variable mapping:
+education                 -> education
+ofjobs                    -> n_jobs
+yearsexp                  -> years_exp
+honors                    -> honors
+volunteer                 -> volunteer
+military                  -> military
+empholes                  -> emp_holes
+occupspecific             -> occup_specific
+occupbroad                -> occup_broad
+workinschool              -> work_in_school
+email                     -> email
+computerskills            -> computer_skills
+specialskills             -> special_skills
+firstname                 -> first_name
+sex                       -> sex
+race                      -> race
+h                         -> h
+l                         -> l
+call                      -> call
+city                      -> city
+kind                      -> kind
+adid                      -> ad_id
+fracblack                 -> frac_black
+fracwhite                 -> frac_white
+lmedhhinc                 -> l_med_hh_inc
+fracdropout               -> frac_dropout
+fraccolp                  -> frac_colp
+linc                      -> l_inc
+col                       -> col
+expminreq                 -> exp_min_req
+schoolreq                 -> school_req
+eoe                       -> eoe
+parent_sales              -> parent_sales
+parent_emp                -> parent_emp
+branch_sales              -> branch_sales
+branch_emp                -> branch_emp
+fed                       -> fed
+fracblack_empzip          -> frac_black_emp_zip
+fracwhite_empzip          -> frac_white_emp_zip
+lmedhhinc_empzip          -> l_med_hh_inc_emp_zip
+fracdropout_empzip        -> frac_dropout_emp_zip
+fraccolp_empzip           -> frac_colp_emp_zip
+linc_empzip               -> l_inc_emp_zip
+manager                   -> manager
+supervisor                -> supervisor
+secretary                 -> secretary
+offsupport                -> off_support
+salesrep                  -> sales_rep
+retailsales               -> retail_sales
+req                       -> req
+expreq                    -> exp_req
+comreq                    -> com_req
+educreq                   -> educ_req
+compreq                   -> comp_req
+orgreq                    -> org_req
+manuf                     -> manuf
+transcom                  -> trans_com
+bankreal                  -> bank_real
+trade                     -> trade
+busservice                -> bus_service
+othservice                -> oth_service
+missind                   -> miss_ind
+ownership                 -> ownership
+
+CSV columns: 63
+DTA comparison columns: 63
+Missing columns: set()
+Extra columns: set()
+CSV exp_min_req missing: 2746
+DTA exp_min_req missing: 2746
+
+PASS: All 63 shared variables match!
+All 4870 observations match.
+
+========================================
+Variable: id
+Data type: str
+Unique values: 289
+
+Value counts:
+id
+b      3364
+a       358
+281       4
+221       4
+366       4
+349       4
+254       4
+1         4
+393       4
+230       4
+290       4
+402       4
+185       4
+358       4
+375       4
+359       4
+11        4
+403       4
+264       4
+291       4
+Name: count, dtype: int64
+
+========================================
+Variable: ad
+Data type: str
+Unique values: 303
+
+Value counts:
+ad
+3     220
+4     204
+5     204
+1     200
+6     200
+2     196
+7     186
+8     186
+9     184
+10    178
+14    154
+11    128
+12    122
+13    118
+15    108
+19     98
+18     96
+17     94
+16     86
+20     86
+Name: count, dtype: int64
+
+========================================
+Variable: adid
+Data type: float32
+Unique values: 1323
+
+Value counts:
+adid
+384.0    4
+386.0    4
+389.0    4
+390.0    4
+392.0    4
+391.0    4
+393.0    4
+395.0    4
+394.0    4
+396.0    4
+398.0    4
+399.0    4
+401.0    4
+402.0    4
+404.0    4
+405.0    4
+406.0    4
+407.0    4
+412.0    4
+411.0    4
+Name: count, dtype: int64
+id -> ID
+ad -> Ad #
+adid -> employment ad identifier
+ID and city relationship:
+city    b     c  total
+id                    
+b     660  2704   3364
+a     358     0    358
+44      4     0      4
+45      4     0      4
+46      4     0      4
+47      4     0      4
+48      4     0      4
+50      4     0      4
+53      4     0      4
+55      4     0      4
+56      4     0      4
+59      4     0      4
+60      4     0      4
+64      4     0      4
+69      4     0      4
+
+Unique adid values per ad:
+adid
+1     250
+2       6
+3       6
+4       5
+5       2
+6       3
+7       1
+8       1
+9       2
+10      2
+12      1
+14      1
+16      2
+20      1
+22      2
+24      1
+25      2
+28      1
+32      2
+33      1
+40      1
+51      1
+52      1
+54      2
+57      1
+61      2
+62      2
+67      1
+Name: count, dtype: int64
+
+Unique adid values per id:
+adid
+1      287
+91       1
+945      1
+Name: count, dtype: int64
+
+Number of adid values per (id, ad) pair:
+adid
+1     544
+2       1
+3       3
+4       3
+6       1
+8       1
+10      2
+15      1
+16      1
+17      1
+18      2
+22      1
+24      2
+26      1
+30      1
+45      2
+46      1
+48      1
+50      1
+54      1
+55      2
+56      1
+58      1
+Name: count, dtype: int64
+
+Number of (id, ad) pairs per adid:
+1    1323
+Name: count, dtype: int64
+
+Unique (id, ad) pairs: 575
+Unique adid values: 1323
+
+============================================================
+RUN: 02_audit_data.py
+============================================================
+Dataset loaded successfully.
+Dimensions: (4870, 63)
+Missing ad_id: 0
+Unique ad identifiers: 1323
+
+Ad cluster size distribution:
+count    1323.000000
+mean        3.681028
+std         0.732534
+min         2.000000
+25%         4.000000
+50%         4.000000
+75%         4.000000
+max         4.000000
+Name: n_resumes, dtype: float64
+
+Number of ads receiving multiple resumes: 1323
+n_resumes
+2     211
+4    1112
+Name: count, dtype: int64
+Total resumes: 4870
+race values: {'b', 'w'}
+
+call values: [np.int64(0), np.int64(1)]
+call missing: 0
+
+h values: [np.int64(0), np.int64(1)]
+h missing: 0
+
+l values: [np.int64(0), np.int64(1)]
+l missing: 0
+Duplicate occurrences: 0
+Total rows involved in duplicates: 0
+Missingness summary:
+            variable  missing_n  missing_pct
+          school_req       4350        89.32
+        branch_sales       4262        87.52
+          branch_emp       4212        86.49
+        parent_sales       3198        65.67
+          parent_emp       3148        64.64
+l_med_hh_inc_emp_zip       2962        60.82
+  frac_white_emp_zip       2952        60.62
+  frac_black_emp_zip       2952        60.62
+frac_dropout_emp_zip       2952        60.62
+       l_inc_emp_zip       2952        60.62
+   frac_colp_emp_zip       2952        60.62
+         exp_min_req       2746        56.39
+           ownership       1992        40.90
+                 fed       1768        36.30
+        frac_dropout         86         1.77
+           frac_colp         86         1.77
+          frac_black         86         1.77
+          frac_white         86         1.77
+        l_med_hh_inc         86         1.77
+               l_inc         86         1.77
+          first_name          0         0.00
+      special_skills          0         0.00
+     computer_skills          0         0.00
+                 sex          0         0.00
+           education          0         0.00
+              n_jobs          0         0.00
+           years_exp          0         0.00
+              honors          0         0.00
+           volunteer          0         0.00
+            military          0         0.00
+           emp_holes          0         0.00
+                 col          0         0.00
+                race          0         0.00
+                   l          0         0.00
+                   h          0         0.00
+                call          0         0.00
+                city          0         0.00
+                kind          0         0.00
+               ad_id          0         0.00
+      occup_specific          0         0.00
+         occup_broad          0         0.00
+      work_in_school          0         0.00
+               email          0         0.00
+             manager          0         0.00
+          supervisor          0         0.00
+           secretary          0         0.00
+                 eoe          0         0.00
+         off_support          0         0.00
+           sales_rep          0         0.00
+                 req          0         0.00
+        retail_sales          0         0.00
+             com_req          0         0.00
+            educ_req          0         0.00
+            comp_req          0         0.00
+             exp_req          0         0.00
+             org_req          0         0.00
+               manuf          0         0.00
+           bank_real          0         0.00
+           trans_com          0         0.00
+               trade          0         0.00
+         bus_service          0         0.00
+         oth_service          0         0.00
+            miss_ind          0         0.00
+0    4784
+6      86
+Name: count, dtype: int64
+Rows satisfying h + l = 1: 4870
+Rows violating h + l = 1: 0
+
+============================================================
+RUN: 03_reproduce_descriptives.py
+============================================================
+D:\11243\OneDrive\文档\STUDY\Postgraduate\RBUS510 Research Methods in Business, AY2026_27\Replication Folder-20261022\resume-discrimination-replication\src\03_reproduce_descriptives.py:186: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+Dataset loaded: (4870, 63)
+Treatment distribution:
+white
+0    2435
+1    2435
+Name: count, dtype: int64
+
+Treatment group labels:
+white = 1: White-sounding names
+white = 0: African-American-sounding names
+
+Callback Rate Summary:
+                     name_group  n_resumes  callbacks  callback_rate  callback_rate_pct
+           White-sounding names       2435        235       0.096509           9.650924
+African-American-sounding names       2435        157       0.064476           6.447639
+
+Primary Callback Gap
+-----------------------------
+White callback rate: 9.65%
+Black callback rate: 6.45%
+Absolute difference: 3.20 percentage points
+Relative difference: 49.68%
+Callback rate ratio: 1.497
+Two-sample test of proportions
+Z statistic: 4.1084
+P-value: 0.000040
+95% CI for callback-rate difference:
+Lower bound: 1.68 pp
+Upper bound: 4.73 pp
+
+============================================================
+RUN: 04_baseline_lpm.py
+============================================================
+Dataset loaded: (4870, 63)
+Analysis sample: 4870
+
+Treatment distribution:
+white
+0    2435
+1    2435
+Name: count, dtype: int64
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                   call   R-squared:                       0.003
+Model:                            OLS   Adj. R-squared:                  0.003
+Method:                 Least Squares   F-statistic:                     16.93
+Date:                Fri, 18 Dec 2026   Prob (F-statistic):           3.94e-05
+Time:                        16:03:32   Log-Likelihood:                -562.24
+No. Observations:                4870   AIC:                             1128.
+Df Residuals:                    4868   BIC:                             1141.
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0645      0.006     11.713      0.000       0.054       0.075
+white          0.0320      0.008      4.115      0.000       0.017       0.047
+==============================================================================
+Omnibus:                     2969.205   Durbin-Watson:                   1.440
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            18927.068
+Skew:                           3.068   Prob(JB):                         0.00
+Kurtosis:                      10.458   Cond. No.                         2.62
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+Difference in Means: 0.032032854209445585
+OLS Treatment Coefficient: 0.03203285420944495
+
+Intercept: 0.06447638603696126
+White-group predicted callback rate: 0.09650924024640621
+
+PASS: OLS coefficient equals difference in means.
+
+Baseline LPM Results:
+variable  coefficient  std_error  t_statistic      p_value  ci_lower  ci_upper
+   const     0.064476   0.005505    11.712747 2.871674e-31  0.053684  0.075268
+   white     0.032033   0.007785     4.114705 3.940803e-05  0.016771  0.047295
+
+Interpretation
+-----------------------------
+Intercept: 0.064476 (6.45%)
+Treatment coefficient: 0.032033
+Treatment effect: 3.20 percentage points
+P-value: 0.000039
+95% CI: [1.68, 4.73] pp
+
+============================================================
+RUN: 05_precision_controls.py
+============================================================
+Missing values in selected variables:
+call               0
+white              0
+city               0
+sex                0
+h                  0
+years_exp          0
+education          0
+computer_skills    0
+special_skills     0
+dtype: int64
+
+Analysis sample: 4870
+M1_Baseline: call ~ white
+M2_Design: call ~ white + C(city) + C(sex) + h
+M3_Full: call ~ white + C(city) + C(sex) + h + years_exp + C(education) + computer_skills + special_skills
+
+==================================================
+M1_Baseline
+==================================================
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                   call   R-squared:                       0.003
+Model:                            OLS   Adj. R-squared:                  0.003
+Method:                 Least Squares   F-statistic:                     16.93
+Date:                Fri, 18 Dec 2026   Prob (F-statistic):           3.94e-05
+Time:                        16:03:34   Log-Likelihood:                -562.24
+No. Observations:                4870   AIC:                             1128.
+Df Residuals:                    4868   BIC:                             1141.
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept      0.0645      0.006     11.713      0.000       0.054       0.075
+white          0.0320      0.008      4.115      0.000       0.017       0.047
+==============================================================================
+Omnibus:                     2969.205   Durbin-Watson:                   1.440
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            18927.068
+Skew:                           3.068   Prob(JB):                         0.00
+Kurtosis:                      10.458   Cond. No.                         2.62
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+==================================================
+M2_Design
+==================================================
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                   call   R-squared:                       0.008
+Model:                            OLS   Adj. R-squared:                  0.007
+Method:                 Least Squares   F-statistic:                     9.808
+Date:                Fri, 18 Dec 2026   Prob (F-statistic):           6.70e-08
+Time:                        16:03:35   Log-Likelihood:                -551.14
+No. Observations:                4870   AIC:                             1112.
+Df Residuals:                    4865   BIC:                             1145.
+Df Model:                           4                                         
+Covariance Type:            nonrobust                                         
+================================================================================
+                   coef    std err          t      P>|t|      [0.025      0.975]
+--------------------------------------------------------------------------------
+Intercept        0.0810      0.009      9.322      0.000       0.064       0.098
+C(city)[T.c]    -0.0345      0.008     -4.239      0.000      -0.050      -0.019
+C(sex)[T.m]     -0.0204      0.010     -2.125      0.034      -0.039      -0.002
+white            0.0323      0.008      4.150      0.000       0.017       0.047
+h                0.0143      0.008      1.836      0.066      -0.001       0.029
+==============================================================================
+Omnibus:                     2951.492   Durbin-Watson:                   1.447
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            18644.481
+Skew:                           3.048   Prob(JB):                         0.00
+Kurtosis:                      10.397   Cond. No.                         4.44
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+==================================================
+M3_Full
+==================================================
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                   call   R-squared:                       0.024
+Model:                            OLS   Adj. R-squared:                  0.022
+Method:                 Least Squares   F-statistic:                     10.75
+Date:                Fri, 18 Dec 2026   Prob (F-statistic):           7.54e-20
+Time:                        16:03:35   Log-Likelihood:                -512.15
+No. Observations:                4870   AIC:                             1048.
+Df Residuals:                    4858   BIC:                             1126.
+Df Model:                          11                                         
+Covariance Type:            nonrobust                                         
+=====================================================================================
+                        coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------------
+Intercept             0.0286      0.043      0.660      0.509      -0.056       0.114
+C(city)[T.c]         -0.0285      0.008     -3.396      0.001      -0.045      -0.012
+C(sex)[T.m]          -0.0158      0.010     -1.570      0.116      -0.035       0.004
+C(education)[T.1]     0.0078      0.058      0.134      0.893      -0.107       0.122
+C(education)[T.2]     0.0358      0.044      0.822      0.411      -0.050       0.121
+C(education)[T.3]     0.0105      0.041      0.255      0.799      -0.070       0.091
+C(education)[T.4]     0.0218      0.041      0.537      0.591      -0.058       0.101
+white                 0.0315      0.008      4.077      0.000       0.016       0.047
+h                     0.0114      0.008      1.423      0.155      -0.004       0.027
+years_exp             0.0027      0.001      3.382      0.001       0.001       0.004
+computer_skills      -0.0160      0.011     -1.463      0.144      -0.037       0.005
+special_skills        0.0673      0.008      7.922      0.000       0.051       0.084
+==============================================================================
+Omnibus:                     2887.014   Durbin-Watson:                   1.471
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            17643.599
+Skew:                           2.976   Prob(JB):                         0.00
+Kurtosis:                      10.178   Cond. No.                         228.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+Treatment Effect Comparison:
+      model  n_obs  coef_white  effect_pp  se_white   t_stat  p_value  ci_lower_pp  ci_upper_pp  r_squared  adj_r_squared
+M1_Baseline   4870    0.032033   3.203285  0.007785 4.114705 0.000039     1.677080     4.729491   0.003466       0.003261
+  M2_Design   4870    0.032250   3.225046  0.007770 4.150473 0.000034     1.701714     4.748377   0.008000       0.007184
+    M3_Full   4870    0.031478   3.147763  0.007721 4.077086 0.000046     1.634172     4.661353   0.023758       0.021548
+
+Comparison: M3 vs. M1
+-----------------------------
+Change in treatment coefficient: -0.0555 pp
+Change in standard error: -0.83%
+Precision improved under conventional SE.
+PASS: Baseline LPM matches Stage 3 and Stage 4.
+Regression summaries saved.
+
+============================================================
+RUN: 06_quality_heterogeneity.py
+============================================================
+Analysis sample: 4870
+
+Subgroup Callback Rates:
+         n_resumes  callbacks  callback_rate  callback_rate_pct
+white h                                                        
+0     0       1212         75       0.061881           6.188119
+      1       1223         82       0.067048           6.704824
+1     0       1212        103       0.084983           8.498350
+      1       1223        132       0.107931          10.793132
+PASS: All four subgroup targets match.
+
+Quality Returns:
+African-American group: 0.5167 pp
+White group: 2.2948 pp
+Difference in quality returns: 1.7781 pp
+
+Name-signal gaps:
+Low-quality resumes: 2.3102 pp
+High-quality resumes: 4.0883 pp
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                   call   R-squared:                       0.004
+Model:                            OLS   Adj. R-squared:                  0.004
+Method:                 Least Squares   F-statistic:                     7.169
+Date:                Fri, 18 Dec 2026   Prob (F-statistic):           8.44e-05
+Time:                        16:03:37   Log-Likelihood:                -559.96
+No. Observations:                4870   AIC:                             1128.
+Df Residuals:                    4866   BIC:                             1154.
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept      0.0619      0.008      7.933      0.000       0.047       0.077
+white          0.0231      0.011      2.094      0.036       0.001       0.045
+h              0.0052      0.011      0.469      0.639      -0.016       0.027
+white:h        0.0178      0.016      1.142      0.253      -0.013       0.048
+==============================================================================
+Omnibus:                     2965.631   Durbin-Watson:                   1.439
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            18871.588
+Skew:                           3.064   Prob(JB):                         0.00
+Kurtosis:                      10.447   Cond. No.                         6.87
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+PASS: Interaction coefficient matches
+the difference in quality-associated gaps.
+
+Interaction effect: 1.7781 pp
+P-value: 0.253393
+95% CI: [-1.2736, 4.8297] pp
+
+White-sounding
+Z statistic: 1.9174
+P-value: 0.055189
+
+African-American-sounding
+Z statistic: 0.5191
+P-value: 0.603708
+
+Stage 6 outputs saved.
+
+============================================================
+RUN: 07_robust_inference.py
+============================================================
+Observations: 4870
+Advertisement clusters: 1323
+
+M1_Baseline
+Formula: call ~ white
+N: 4870
+Target coefficient: 0.03203285420944495
+
+M3_Full
+Formula: call ~ white + C(city) + C(sex) + h + years_exp + C(education) + computer_skills + special_skills
+N: 4870
+Target coefficient: 0.03147762558366863
+
+M4_Interaction
+Formula: call ~ white * h
+N: 4870
+Target coefficient: 0.01778076417617224
+
+M1_Baseline
+Cluster count: 1323
+Covariance estimators calculated.
+
+M3_Full
+Cluster count: 1323
+Covariance estimators calculated.
+
+M4_Interaction
+Cluster count: 1323
+Covariance estimators calculated.
+
+Robust Inference Comparison:
+         model          method variable  coefficient  effect_pp  std_error   t_stat      p_value  ci_lower_pp  ci_upper_pp  n_obs
+   M1_Baseline    Conventional    white     0.032033   3.203285   0.007785 4.114705 3.940803e-05     1.677080     4.729491   4870
+   M1_Baseline             HC3    white     0.032033   3.203285   0.007787 4.113860 3.955213e-05     1.676767     4.729804   4870
+   M1_Baseline Clustered_ad_id    white     0.032033   3.203285   0.006195 5.171150 2.685036e-07     1.988067     4.418504   4870
+       M3_Full    Conventional    white     0.031478   3.147763   0.007721 4.077086 4.633270e-05     1.634172     4.661353   4870
+       M3_Full             HC3    white     0.031478   3.147763   0.007697 4.089518 4.392616e-05     1.638773     4.656752   4870
+       M3_Full Clustered_ad_id    white     0.031478   3.147763   0.006186 5.088570 4.128016e-07     1.934228     4.361297   4870
+M4_Interaction    Conventional  white:h     0.017781   1.778076   0.015566 1.142283 2.533928e-01    -1.273561     4.829714   4870
+M4_Interaction             HC3  white:h     0.017781   1.778076   0.015567 1.142217 2.534201e-01    -1.273737     4.829890   4870
+M4_Interaction Clustered_ad_id  white:h     0.017781   1.778076   0.011124 1.598409 1.101909e-01    -0.404193     3.960346   4870
+PASS: All coefficients remain unchanged across covariance estimators.
+
+Changes Relative to Conventional SE:
+         model          method  se_change_pct
+   M1_Baseline             HC3       0.020540
+   M1_Baseline Clustered_ad_id     -20.429592
+       M3_Full             HC3      -0.304003
+       M3_Full Clustered_ad_id     -19.877564
+M4_Interaction             HC3       0.005763
+M4_Interaction Clustered_ad_id     -28.536282
+
+============================================================
+RUN: 09_record_environment.py
+============================================================
+Software Environment
+----------------------------------------
+Python: 3.13.12
+pandas: 3.0.1
+NumPy: 2.4.3
+SciPy: 1.17.1
+statsmodels: 0.14.6
+matplotlib: 3.11.2
+Software environment saved.

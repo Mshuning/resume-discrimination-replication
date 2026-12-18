@@ -181,11 +181,8 @@ cython_debug/
 .cursorindexingignore
 
 
-# Research project: raw data
-/data/raw/
-
-# Generated analysis outputs
-/outputs/
+# Research project
+# Raw datasets and generated analytical outputs are tracked for replication and submission purposes.
 
 # Local environment and secrets
 .env
@@ -195,3 +192,7 @@ cython_debug/
 # Temporary files
 *.tmp
 ~$*
+
+# Operating system files
+.DS_Store
+Thumbs.db
